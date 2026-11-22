@@ -1,62 +1,205 @@
 {
- "generated_at": "2026-11-15T22:27:40Z",
+ "generated_at": "2026-11-22T23:18:08Z",
  "stats": {
   "pool": 2455,
   "stage1": 90,
-  "evaluated": 54,
+  "evaluated": 71,
   "skipped": {
-   "no usable options chain": 28,
-   "price below floor": 6,
-   "Tiingo returned no usable rows": 2
+   "no usable options chain": 16,
+   "price below floor": 3
   }
  },
  "picks": [
   {
-   "ticker": "BBW",
-   "price": 29.4,
-   "earnings": "2026-12-04",
-   "earnings_in_days": 19,
-   "option_days": 33,
-   "implied_move_pct": 18.5,
-   "big_day_pct": 6.6,
-   "past_earnings_moves_n": 4,
-   "past_earnings_move_median_pct": 13.3,
-   "past_earnings_move_max_pct": 23.7,
-   "implied_vs_past_moves": 1.4,
-   "atm_spread_pct": 10.5,
-   "min_open_interest": 262,
+   "ticker": "CRWD",
+   "price": 229.44,
+   "earnings": "2026-12-01",
+   "earnings_in_days": 9,
+   "option_days": 12,
+   "implied_move_pct": 16.7,
+   "big_day_pct": 6.5,
+   "past_earnings_moves_n": 8,
+   "past_earnings_move_median_pct": 5.9,
+   "past_earnings_move_max_pct": 23.0,
+   "implied_vs_past_moves": 2.82,
+   "atm_spread_pct": 13.3,
+   "min_open_interest": 414,
    "liquid": true,
-   "realized_vol": 0.84,
-   "below_52w_high_pct": 57.7,
-   "return_3m_pct": -22.3,
+   "realized_vol": 0.64,
+   "below_52w_high_pct": 17.7,
+   "return_3m_pct": 20.3,
    "range": {
-    "low": 19.53,
-    "mid": 29.4,
-    "high": 44.27,
-    "sigma_pct": 31.9
+    "low": 190.38,
+    "mid": 229.44,
+    "high": 276.52,
+    "sigma_pct": 14.6
    },
    "call": {
-    "strike": 30,
-    "expiry": "2026-12-18",
-    "cost": 2,
-    "breakeven": 32,
-    "breakeven_move_pct": 8.8,
-    "p_above_breakeven_hist_pct": 39.5,
+    "strike": 240,
+    "expiry": "2026-12-04",
+    "cost": 14.55,
+    "breakeven": 254.55,
+    "breakeven_move_pct": 10.9,
+    "p_above_breakeven_hist_pct": 23.8,
     "max_loss": "100% of premium",
-    "p_above_breakeven_implied_pct": 34.9,
+    "p_above_breakeven_implied_pct": 28.8,
     "value_multiple_if_move_up": {
-     "1x_implied_move": 2.43,
-     "2x_implied_move": 5.15,
-     "3x_implied_move": 7.88
+     "1x_implied_move": 1.92,
+     "2x_implied_move": 4.56,
+     "3x_implied_move": 7.2
     }
    },
    "why_screened": [
-    "earnings in 19d"
+    "earnings in 9d"
    ],
    "score": 3.0,
    "tag": "options rich vs past earnings moves: premium-selling candidate",
    "notes": [
-    "implied 18.5% vs median past earnings move 13.3% (n=4)"
+    "implied 16.7% vs median past earnings move 5.9% (n=8)"
+   ]
+  },
+  {
+   "ticker": "NTAP",
+   "price": 157.65,
+   "earnings": "2026-12-01",
+   "earnings_in_days": 9,
+   "option_days": 26,
+   "implied_move_pct": 18.1,
+   "big_day_pct": 4.9,
+   "past_earnings_moves_n": 4,
+   "past_earnings_move_median_pct": 2.8,
+   "past_earnings_move_max_pct": 22.1,
+   "implied_vs_past_moves": 6.49,
+   "atm_spread_pct": 10.8,
+   "min_open_interest": 162,
+   "liquid": true,
+   "realized_vol": 0.55,
+   "below_52w_high_pct": 34.1,
+   "return_3m_pct": -15.4,
+   "range": {
+    "low": 129.58,
+    "mid": 157.65,
+    "high": 191.81,
+    "sigma_pct": 15.3
+   },
+   "call": {
+    "strike": 165,
+    "expiry": "2026-12-18",
+    "cost": 19.1,
+    "breakeven": 184.1,
+    "breakeven_move_pct": 16.8,
+    "p_above_breakeven_hist_pct": 15.5,
+    "max_loss": "100% of premium",
+    "p_above_breakeven_implied_pct": 21.9,
+    "value_multiple_if_move_up": {
+     "1x_implied_move": 1.11,
+     "2x_implied_move": 2.61,
+     "3x_implied_move": 4.11
+    }
+   },
+   "why_screened": [
+    "earnings in 9d"
+   ],
+   "score": 3.0,
+   "tag": "options rich vs past earnings moves: premium-selling candidate",
+   "notes": [
+    "implied 18.1% vs median past earnings move 2.8% (n=4)"
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "price": 304.41,
+   "earnings": "2026-12-09",
+   "earnings_in_days": 17,
+   "option_days": 19,
+   "implied_move_pct": 16.7,
+   "big_day_pct": 6.0,
+   "past_earnings_moves_n": 9,
+   "past_earnings_move_median_pct": 6.9,
+   "past_earnings_move_max_pct": 38.4,
+   "implied_vs_past_moves": 2.43,
+   "atm_spread_pct": 10.9,
+   "min_open_interest": 250,
+   "liquid": true,
+   "realized_vol": 0.56,
+   "below_52w_high_pct": 36.6,
+   "return_3m_pct": -15.0,
+   "range": {
+    "low": 246.69,
+    "mid": 304.41,
+    "high": 375.64,
+    "sigma_pct": 16.4
+   },
+   "call": {
+    "strike": 320,
+    "expiry": "2026-12-11",
+    "cost": 19.4,
+    "breakeven": 339.4,
+    "breakeven_move_pct": 11.5,
+    "p_above_breakeven_hist_pct": 25.4,
+    "max_loss": "100% of premium",
+    "p_above_breakeven_implied_pct": 28.2,
+    "value_multiple_if_move_up": {
+     "1x_implied_move": 1.82,
+     "2x_implied_move": 4.44,
+     "3x_implied_move": 7.06
+    }
+   },
+   "why_screened": [
+    "earnings in 17d"
+   ],
+   "score": 3.0,
+   "tag": "options rich vs past earnings moves: premium-selling candidate",
+   "notes": [
+    "implied 16.7% vs median past earnings move 6.9% (n=9)"
+   ]
+  },
+  {
+   "ticker": "CRDO",
+   "price": 99.86,
+   "earnings": "2026-12-01",
+   "earnings_in_days": 9,
+   "option_days": 12,
+   "implied_move_pct": 24.5,
+   "big_day_pct": 10.9,
+   "past_earnings_moves_n": 4,
+   "past_earnings_move_median_pct": 13.3,
+   "past_earnings_move_max_pct": 27.0,
+   "implied_vs_past_moves": 1.84,
+   "atm_spread_pct": 8.5,
+   "min_open_interest": 110,
+   "liquid": true,
+   "realized_vol": 1.11,
+   "below_52w_high_pct": 67.0,
+   "return_3m_pct": -55.1,
+   "range": {
+    "low": 69.58,
+    "mid": 99.86,
+    "high": 143.31,
+    "sigma_pct": 28.2
+   },
+   "call": {
+    "strike": 105,
+    "expiry": "2026-12-04",
+    "cost": 11.1,
+    "breakeven": 116.1,
+    "breakeven_move_pct": 16.3,
+    "p_above_breakeven_hist_pct": 29.6,
+    "max_loss": "100% of premium",
+    "p_above_breakeven_implied_pct": 29.6,
+    "value_multiple_if_move_up": {
+     "1x_implied_move": 1.74,
+     "2x_implied_move": 3.94,
+     "3x_implied_move": 6.15
+    }
+   },
+   "why_screened": [
+    "earnings in 9d"
+   ],
+   "score": 3.0,
+   "tag": "options rich vs past earnings moves: premium-selling candidate",
+   "notes": [
+    "implied 24.5% vs median past earnings move 13.3% (n=4)"
    ]
   }
  ]
