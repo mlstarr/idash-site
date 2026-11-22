@@ -50,17 +50,17 @@ function renderCC(s) {
     m.textContent = (c.contracts_max !== undefined ? "Up to " + c.contracts_max + " contracts. " : "") +
       "Model value uses " + (c.realized_vol_used * 100).toFixed(0) + "% realized vol; a strike qualifies only if the market pays " +
       c.settings.min_edge_pct + "%+ over that value (delta ≤ " + c.settings.max_delta + "). " +
-      c.qualifying + " qualifying strikes. Never sell below the minimum premium.";
+      c.qualifying + " qualifying strikes. Score (0-100) = 40% income above model value + 30% annualized yield + 30% upside kept (low delta), minus 10 if earnings fall before expiry; ranked best first. Never sell below the minimum premium.";
     root.appendChild(m);
     if (!c.top.length) { const n = document.createElement("p"); n.textContent = "Nothing qualifies right now: no covered call is the recommendation."; root.appendChild(n); return; }
     const tb = document.createElement("table");
-    tb.innerHTML = "<thead><tr><th>Expiry</th><th class='num'>Strike</th><th class='num'>Delta</th><th class='num'>Bid / Ask</th><th class='num'>Model value</th><th class='num'>Edge</th><th class='num'>Min premium</th><th class='num'>Yield (ann.)</th><th>Note</th></tr></thead>";
+    tb.innerHTML = "<thead><tr><th>Expiry</th><th class='num'>Strike</th><th class='num'>Delta</th><th class='num'>Bid / Ask</th><th class='num'>Model value</th><th class='num'>Edge</th><th class='num'>Min premium</th><th class='num'>Yield (ann.)</th><th class='num'>Score</th><th>Note</th></tr></thead>";
     const body = document.createElement("tbody");
     c.top.forEach(r => {
       const tr = document.createElement("tr");
       [r.expiry + " (" + r.days + "d)", r.strike, r.delta, r.bid + " / " + r.ask, r.model_value, r.edge_pct + "%",
-       r.min_premium, r.yield_pct + "% (" + r.annualized_yield_pct + "%)",
-       r.earnings_before_expiry ? "⚠ earnings before expiry" : ""].forEach((v, i) => tr.appendChild(cell(String(v), i && i < 8 ? "num" : "")));
+       r.min_premium, r.yield_pct + "% (" + r.annualized_yield_pct + "%)", r.score,
+       (r === c.top[0] ? "TOP CHOICE. " : "") + (r.earnings_before_expiry ? "⚠ earnings before expiry" : "")].forEach((v, i) => tr.appendChild(cell(String(v), i && i < 9 ? "num" : "")));
       body.appendChild(tr);
     });
     tb.appendChild(body); root.appendChild(tb);
