@@ -60,6 +60,13 @@ function renderCC(s) {
         : "Recommendation: sell none; the best strike scores below 40, so the extra income is not worth the capped upside.";
       root.appendChild(rec);
     }
+    if (c.tax_notes && c.tax_notes.length) {
+      const tx = document.createElement("div"); tx.className = "muted";
+      const th = document.createElement("strong"); th.textContent = "Tax considerations (your ASTS shares are long-term):"; tx.appendChild(th);
+      const ul = document.createElement("ul"); c.tax_notes.forEach(n => { const li = document.createElement("li"); li.textContent = n; ul.appendChild(li); });
+      const fine = document.createElement("p"); fine.textContent = "General U.S. federal rules, not tax advice. The system does not know your cost basis, bracket or state. Check with a tax professional before selling.";
+      tx.append(ul, fine); root.appendChild(tx);
+    }
     if (!c.top.length) { const n = document.createElement("p"); n.textContent = "Nothing qualifies right now: no covered call is the recommendation."; root.appendChild(n); return; }
     const tb = document.createElement("table");
     tb.innerHTML = "<thead><tr><th>Expiry</th><th class='num'>Strike</th><th class='num'>Delta</th><th class='num'>Bid / Ask</th><th class='num'>Model value</th><th class='num'>Edge</th><th class='num'>Min premium</th><th class='num'>Yield (ann.)</th><th class='num'>Score</th><th class='num'>Contracts</th><th class='num'>Premium total</th><th>Note</th></tr></thead>";
@@ -69,7 +76,7 @@ function renderCC(s) {
       [r.expiry + " (" + r.days + "d)", r.strike, r.delta, r.bid + " / " + r.ask, r.model_value, r.edge_pct + "%",
        r.min_premium, r.yield_pct + "% (" + r.annualized_yield_pct + "%)", r.score,
        r.contracts !== undefined ? r.contracts : "", r.premium_total !== undefined ? "$" + r.premium_total : "",
-       (r === c.top[0] ? "TOP CHOICE. " : "") + (r.earnings_before_expiry ? "⚠ earnings before expiry" : "")].forEach((v, i) => tr.appendChild(cell(String(v), i && i < 11 ? "num" : "")));
+       (r === c.top[0] ? "TOP CHOICE. " : "") + (r.assign_prob_pct != null ? "~" + r.assign_prob_pct + "% chance of assignment. " + (r.qualified ? "Qualified covered call. " : "Not a qualified covered call (30 days or less). ") : "") + (r.earnings_before_expiry ? "⚠ earnings before expiry" : "")].forEach((v, i) => tr.appendChild(cell(String(v), i && i < 11 ? "num" : "")));
       body.appendChild(tr);
     });
     tb.appendChild(body); root.appendChild(tb);
