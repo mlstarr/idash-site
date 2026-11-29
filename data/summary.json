@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T16:42:44Z",
+  "generated_at": "2026-11-29T16:53:28Z",
   "run_date": "2026-11-29",
   "tickers": [
     {
       "ticker": "ACHR",
       "last_close": 3.22,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1511,
+      "close_fact_id": 1599,
       "forecast": {
         "horizon_days": 7,
         "q10": 2.8067,
@@ -18,15 +18,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.902,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 82.4,
+      "iv_history_weeks": 18,
+      "iv_rank": 77.8,
       "iv_rv_ratio": 1.19
     },
     {
       "ticker": "ASTS",
       "last_close": 26.85,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1515,
+      "close_fact_id": 1603,
       "forecast": {
         "horizon_days": 7,
         "q10": 22.4431,
@@ -38,8 +38,8 @@
       "iv_near_days": 5,
       "iv_atm": 1.074,
       "iv_days_to_expiry": 40,
-      "iv_history_weeks": 18,
-      "iv_rank": 33.3,
+      "iv_history_weeks": 19,
+      "iv_rank": 31.6,
       "iv_rv_ratio": 1.08,
       "covered_call": {
         "realized_vol_used": 0.993,
@@ -158,7 +158,7 @@
       "earnings_in_days": 8,
       "last_close": 95.78,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1519,
+      "close_fact_id": 1607,
       "forecast": {
         "horizon_days": 7,
         "q10": 84.8399,
@@ -171,15 +171,15 @@
       "iv_atm": 1.1054,
       "iv_days_to_expiry": 19,
       "earnings_before_expiry": true,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.65
     },
     {
       "ticker": "CRSP",
       "last_close": 42.37,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1523,
+      "close_fact_id": 1611,
       "forecast": {
         "horizon_days": 7,
         "q10": 38.1698,
@@ -191,15 +191,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.6763,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.17
     },
     {
       "ticker": "FLY",
       "last_close": 19.44,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1527,
+      "close_fact_id": 1615,
       "forecast": {
         "horizon_days": 7,
         "q10": 15.8712,
@@ -211,15 +211,15 @@
       "iv_near_days": 5,
       "iv_atm": 1.04,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 58.8,
+      "iv_history_weeks": 18,
+      "iv_rank": 55.6,
       "iv_rv_ratio": 0.93
     },
     {
       "ticker": "IONQ",
       "last_close": 24.97,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1531,
+      "close_fact_id": 1619,
       "forecast": {
         "horizon_days": 7,
         "q10": 21.0703,
@@ -231,15 +231,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.9686,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 82.4,
+      "iv_history_weeks": 18,
+      "iv_rank": 77.8,
       "iv_rv_ratio": 1.03
     },
     {
       "ticker": "IPX",
       "last_close": 12.29,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1535,
+      "close_fact_id": 1623,
       "forecast": {
         "horizon_days": 7,
         "q10": 10.3348,
@@ -253,7 +253,7 @@
       "ticker": "JOBY",
       "last_close": 4.05,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1537,
+      "close_fact_id": 1625,
       "forecast": {
         "horizon_days": 7,
         "q10": 3.5731,
@@ -265,15 +265,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.8227,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 82.4,
+      "iv_history_weeks": 18,
+      "iv_rank": 77.8,
       "iv_rv_ratio": 1.19
     },
     {
       "ticker": "KTOS",
       "last_close": 30.39,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1541,
+      "close_fact_id": 1629,
       "forecast": {
         "horizon_days": 7,
         "q10": 27.3754,
@@ -285,15 +285,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.7641,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 18,
-      "iv_rank": 88.9,
+      "iv_history_weeks": 19,
+      "iv_rank": 84.2,
       "iv_rv_ratio": 1.32
     },
     {
       "ticker": "LEU",
       "last_close": 85.43,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1545,
+      "close_fact_id": 1633,
       "forecast": {
         "horizon_days": 7,
         "q10": 73.1116,
@@ -305,15 +305,15 @@
       "iv_near_days": 19,
       "iv_atm": 0.9805,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.14
     },
     {
       "ticker": "LUNR",
       "last_close": 10.0,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1549,
+      "close_fact_id": 1637,
       "forecast": {
         "horizon_days": 7,
         "q10": 8.3008,
@@ -325,15 +325,15 @@
       "iv_near_days": 5,
       "iv_atm": 1.0351,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 76.5,
+      "iv_history_weeks": 18,
+      "iv_rank": 72.2,
       "iv_rv_ratio": 1.0
     },
     {
       "ticker": "OKLO",
       "last_close": 20.85,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1553,
+      "close_fact_id": 1641,
       "forecast": {
         "horizon_days": 7,
         "q10": 17.7423,
@@ -345,15 +345,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.9556,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.07
     },
     {
       "ticker": "ONDS",
       "last_close": 4.1,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1557,
+      "close_fact_id": 1645,
       "forecast": {
         "horizon_days": 7,
         "q10": 3.5192,
@@ -365,8 +365,8 @@
       "iv_near_days": 5,
       "iv_atm": 0.9153,
       "iv_days_to_expiry": 40,
-      "iv_history_weeks": 17,
-      "iv_rank": 23.5,
+      "iv_history_weeks": 18,
+      "iv_rank": 22.2,
       "iv_rv_ratio": 1.08
     },
     {
@@ -375,7 +375,7 @@
       "earnings_in_days": 11,
       "last_close": 11.2,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1561,
+      "close_fact_id": 1649,
       "forecast": {
         "horizon_days": 7,
         "q10": 9.7378,
@@ -388,15 +388,15 @@
       "iv_atm": 1.1872,
       "iv_days_to_expiry": 19,
       "earnings_before_expiry": true,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.53
     },
     {
       "ticker": "PLTR",
       "last_close": 172.17,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1565,
+      "close_fact_id": 1653,
       "forecast": {
         "horizon_days": 7,
         "q10": 155.7747,
@@ -408,15 +408,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.5287,
       "iv_days_to_expiry": 40,
-      "iv_history_weeks": 17,
-      "iv_rank": 58.8,
+      "iv_history_weeks": 18,
+      "iv_rank": 55.6,
       "iv_rv_ratio": 0.95
     },
     {
       "ticker": "QBTS",
       "last_close": 7.58,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1569,
+      "close_fact_id": 1657,
       "forecast": {
         "horizon_days": 7,
         "q10": 6.4497,
@@ -428,15 +428,15 @@
       "iv_near_days": 5,
       "iv_atm": 1.3142,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.47
     },
     {
       "ticker": "RCAT",
       "last_close": 1.88,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1573,
+      "close_fact_id": 1661,
       "forecast": {
         "horizon_days": 7,
         "q10": 1.5176,
@@ -450,7 +450,7 @@
       "ticker": "RDW",
       "last_close": 6.43,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1575,
+      "close_fact_id": 1663,
       "forecast": {
         "horizon_days": 7,
         "q10": 5.387,
@@ -462,15 +462,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.8473,
       "iv_days_to_expiry": 40,
-      "iv_history_weeks": 17,
-      "iv_rank": 41.2,
+      "iv_history_weeks": 18,
+      "iv_rank": 38.9,
       "iv_rv_ratio": 0.86
     },
     {
       "ticker": "RGTI",
       "last_close": 8.53,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1579,
+      "close_fact_id": 1667,
       "forecast": {
         "horizon_days": 7,
         "q10": 7.2493,
@@ -482,15 +482,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.92,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 58.8,
+      "iv_history_weeks": 18,
+      "iv_rank": 55.6,
       "iv_rv_ratio": 1.02
     },
     {
       "ticker": "RKLB",
       "last_close": 50.88,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1583,
+      "close_fact_id": 1671,
       "forecast": {
         "horizon_days": 7,
         "q10": 43.5398,
@@ -502,15 +502,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.8051,
       "iv_days_to_expiry": 40,
-      "iv_history_weeks": 17,
-      "iv_rank": 52.9,
+      "iv_history_weeks": 18,
+      "iv_rank": 50.0,
       "iv_rv_ratio": 0.93
     },
     {
       "ticker": "SMR",
       "last_close": 3.48,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1587,
+      "close_fact_id": 1675,
       "forecast": {
         "horizon_days": 7,
         "q10": 2.9305,
@@ -522,15 +522,15 @@
       "iv_near_days": 5,
       "iv_atm": 1.0729,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.13
     },
     {
       "ticker": "TEM",
       "last_close": 55.91,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1591,
+      "close_fact_id": 1679,
       "forecast": {
         "horizon_days": 7,
         "q10": 47.6262,
@@ -542,15 +542,15 @@
       "iv_near_days": 5,
       "iv_atm": 0.9168,
       "iv_days_to_expiry": 19,
-      "iv_history_weeks": 17,
-      "iv_rank": 94.1,
+      "iv_history_weeks": 18,
+      "iv_rank": 88.9,
       "iv_rv_ratio": 1.03
     },
     {
       "ticker": "UUUU",
       "last_close": 5.71,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1595,
+      "close_fact_id": 1683,
       "forecast": {
         "horizon_days": 7,
         "q10": 5.0467,
@@ -564,7 +564,7 @@
       "ticker": "XNDU",
       "last_close": 2.1,
       "last_close_date": "2026-11-27",
-      "close_fact_id": 1597,
+      "close_fact_id": 1685,
       "forecast": {
         "horizon_days": 7,
         "q10": 1.7248,
