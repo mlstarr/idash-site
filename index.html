@@ -34,6 +34,7 @@
 </table>
 <div id="cc"></div>
 <div id="screen"></div>
+<div id="track"></div>
 <div id="filings"></div>
 <div id="news"></div>
 <div id="scoring" class="muted"></div>
@@ -195,6 +196,29 @@ fetch("data/summary.json", { cache: "no-store" })
     }
   })
   .catch(err => { document.getElementById("stamp").textContent = err.message; });
+
+function renderTrack(s, st) {
+  const root = document.getElementById("track");
+  const h = document.createElement("h2"); h.textContent = "Track record"; root.appendChild(h);
+  const p = (t) => { const e = document.createElement("p"); e.className = "muted"; e.textContent = t; root.appendChild(e); };
+  const cc = s && s.cc_tracking;
+  if (cc) {
+    const t = cc.top_choice;
+    p("Covered calls: " + cc.logged + " recommendations logged. " + (t.n ? "Graded top choices: " + t.n + ", finished above the strike " + t.breach_rate_pct + "% of the time, selling the call beat just holding by " + t.avg_net_vs_holding_pct_of_spot + "% of the stock price on average (negative = the call cost you upside)." : "None have reached expiry yet, so there is nothing to grade."));
+  }
+  if (st && st.by_horizon) {
+    ["28", "84"].forEach(hz => {
+      const b = st.by_horizon[hz]; if (!b) return;
+      if (!b.runs) { p("Entry screen at " + hz + " days: no run has matured yet."); return; }
+      const f = k => b[k].n ? b[k].avg_excess_pct + "% (n=" + b[k].n + ")" : "n/a";
+      p("Entry screen at " + hz + " days, average return versus all stocks screened that day: picks " + f("picked") + "; passed over " + f("not_picked") + "; BUY side " + f("BUY") + "; SELL side " + f("SELL") + ". Small samples say little until many runs accumulate.");
+    });
+  } else { p("Entry screen: grading starts once picks are 28 days old."); }
+}
+Promise.all([
+  fetch("data/summary.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("data/screen_track.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null)
+]).then(([s, st]) => renderTrack(s, st));
 </script>
 </body>
 </html>

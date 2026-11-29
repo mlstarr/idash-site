@@ -1,0 +1,64 @@
+{
+ "generated_at": "2026-11-29T16:42:23Z",
+ "run": {
+  "graded": 0,
+  "fetch_failed": 0,
+  "tickers_waiting": 0
+ },
+ "by_horizon": {
+  "28": {
+   "runs": 0,
+   "picked": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "not_picked": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "BUY": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "SELL": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "NEUTRAL": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "NO READ": {
+    "n": 0,
+    "avg_excess_pct": null
+   }
+  },
+  "84": {
+   "runs": 0,
+   "picked": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "not_picked": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "BUY": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "SELL": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "NEUTRAL": {
+    "n": 0,
+    "avg_excess_pct": null
+   },
+   "NO READ": {
+    "n": 0,
+    "avg_excess_pct": null
+   }
+  }
+ }
+}
