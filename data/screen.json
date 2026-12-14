@@ -1,255 +1,155 @@
 {
- "generated_at": "2026-12-07T00:04:03Z",
+ "generated_at": "2026-12-14T06:54:33Z",
  "stats": {
   "pool": 2455,
-  "stage1": 61,
-  "evaluated": 41,
+  "stage1": 34,
+  "evaluated": 22,
   "skipped": {
-   "no usable options chain": 17,
+   "no usable options chain": 9,
    "price below floor": 3
   }
  },
  "picks": [
   {
-   "ticker": "ORCL",
-   "price": 97.52,
-   "earnings": "2026-12-14",
-   "earnings_in_days": 8,
-   "option_days": 12,
-   "implied_move_pct": 16.9,
-   "implied_earnings_move_pct": 13.5,
+   "ticker": "MU",
+   "price": 756.75,
+   "earnings": "2026-12-17",
+   "earnings_in_days": 3,
+   "option_days": 4,
+   "implied_move_pct": 11.5,
+   "implied_earnings_move_pct": 8.2,
    "ratio_method": 2,
-   "big_day_pct": 6.8,
-   "past_earnings_moves_n": 9,
-   "past_earnings_move_median_pct": 7.6,
-   "past_earnings_move_max_pct": 27.5,
-   "implied_vs_past_moves": 1.76,
-   "atm_spread_pct": 3.1,
-   "min_open_interest": 389,
+   "big_day_pct": 9.9,
+   "past_earnings_moves_n": 10,
+   "past_earnings_move_median_pct": 5.9,
+   "past_earnings_move_max_pct": 17.9,
+   "implied_vs_past_moves": 1.39,
+   "atm_spread_pct": 4.1,
+   "min_open_interest": 283,
    "liquid": true,
-   "realized_vol": 0.7,
-   "below_52w_high_pct": 60.4,
-   "return_3m_pct": -38.4,
+   "realized_vol": 0.96,
+   "below_52w_high_pct": 37.6,
+   "return_3m_pct": -18.1,
    "range": {
-    "low": 78.41,
-    "mid": 97.52,
-    "high": 121.29,
-    "sigma_pct": 17.0
+    "low": 637.91,
+    "mid": 756.75,
+    "high": 897.73,
+    "sigma_pct": 13.3
    },
    "call": {
-    "strike": 102,
+    "strike": 795,
     "expiry": "2026-12-18",
-    "cost": 7,
-    "breakeven": 109,
-    "breakeven_move_pct": 11.8,
-    "p_above_breakeven_hist_pct": 25.7,
+    "cost": 28.6,
+    "breakeven": 823.6,
+    "breakeven_move_pct": 8.8,
+    "p_above_breakeven_hist_pct": 26.3,
     "max_loss": "100% of premium",
-    "p_above_breakeven_implied_pct": 28.9,
+    "p_above_breakeven_implied_pct": 21.3,
     "value_multiple_if_move_up": {
-     "1x_implied_move": 1.71,
-     "2x_implied_move": 4.06,
-     "3x_implied_move": 6.41
+     "1x_implied_move": 1.7,
+     "2x_implied_move": 4.73,
+     "3x_implied_move": 7.76
     }
    },
    "why_screened": [
-    "earnings in 8d",
-    "mover -10%"
+    "earnings in 3d",
+    "mover +11%"
    ],
-   "score": 4.0,
+   "score": 2.0,
    "tag": "options rich vs past earnings moves: premium-selling candidate",
    "notes": [
-    "implied earnings move 13.5% vs median past earnings move 7.6% (n=9)"
+    "implied earnings move 8.2% vs median past earnings move 5.9% (n=10)"
+   ]
+  },
+  {
+   "ticker": "AVAV",
+   "price": 135.82,
+   "earnings": "2026-12-28",
+   "earnings_in_days": 14,
+   "option_days": 32,
+   "implied_move_pct": 34.3,
+   "implied_earnings_move_pct": 26.6,
+   "ratio_method": 2,
+   "big_day_pct": 8.3,
+   "past_earnings_moves_n": 4,
+   "past_earnings_move_median_pct": 13.2,
+   "past_earnings_move_max_pct": 19.7,
+   "implied_vs_past_moves": 2.02,
+   "atm_spread_pct": 12.0,
+   "min_open_interest": 168,
+   "liquid": true,
+   "realized_vol": 0.91,
+   "below_52w_high_pct": 65.4,
+   "return_3m_pct": -11.5,
+   "range": {
+    "low": 88.64,
+    "mid": 135.82,
+    "high": 208.1,
+    "sigma_pct": 33.3
+   },
+   "call": {
+    "strike": 145,
+    "expiry": "2027-01-15",
+    "cost": 1.6,
+    "breakeven": 146.6,
+    "breakeven_move_pct": 7.9,
+    "p_above_breakeven_hist_pct": 40.9,
+    "max_loss": "100% of premium",
+    "p_above_breakeven_implied_pct": 38.0,
+    "value_multiple_if_move_up": {
+     "1x_implied_move": 23.34,
+     "2x_implied_move": 52.42,
+     "3x_implied_move": 81.5
+    }
+   },
+   "why_screened": [
+    "mover +34%"
+   ],
+   "score": 1.0,
+   "tag": "options rich vs past earnings moves: premium-selling candidate",
+   "notes": [
+    "implied earnings move 26.6% vs median past earnings move 13.2% (n=4)"
    ]
   },
   {
    "ticker": "ACN",
-   "price": 256.63,
+   "price": 238.93,
    "earnings": "2026-12-17",
-   "earnings_in_days": 11,
-   "option_days": 12,
-   "implied_move_pct": 15.1,
-   "implied_earnings_move_pct": 12.6,
+   "earnings_in_days": 3,
+   "option_days": 4,
+   "implied_move_pct": 12.6,
+   "implied_earnings_move_pct": 11.7,
    "ratio_method": 2,
    "big_day_pct": 5.0,
    "past_earnings_moves_n": 9,
    "past_earnings_move_median_pct": 5.3,
    "past_earnings_move_max_pct": 20.0,
-   "implied_vs_past_moves": 2.37,
-   "atm_spread_pct": 13.8,
-   "min_open_interest": 215,
+   "implied_vs_past_moves": 2.2,
+   "atm_spread_pct": 9.8,
+   "min_open_interest": 461,
    "liquid": true,
    "realized_vol": 0.57,
-   "below_52w_high_pct": 8.5,
-   "return_3m_pct": 38.5,
+   "below_52w_high_pct": 14.8,
+   "return_3m_pct": 23.5,
    "range": {
-    "low": 217.3,
-    "mid": 256.63,
-    "high": 303.07,
-    "sigma_pct": 13.0
+    "low": 210.58,
+    "mid": 238.93,
+    "high": 271.09,
+    "sigma_pct": 9.9
    },
    "call": {
-    "strike": 270,
+    "strike": 250,
     "expiry": "2026-12-18",
-    "cost": 1.8,
-    "breakeven": 271.8,
-    "breakeven_move_pct": 5.9,
-    "p_above_breakeven_hist_pct": 32.9,
+    "cost": 4,
+    "breakeven": 254,
+    "breakeven_move_pct": 6.3,
+    "p_above_breakeven_hist_pct": 26.7,
     "max_loss": "100% of premium",
-    "p_above_breakeven_implied_pct": 28.4,
+    "p_above_breakeven_implied_pct": 14.0,
     "value_multiple_if_move_up": {
-     "1x_implied_move": 14.04,
-     "2x_implied_move": 35.52,
-     "3x_implied_move": 56.99
-    }
-   },
-   "why_screened": [
-    "earnings in 11d"
-   ],
-   "score": 3.0,
-   "tag": "options rich vs past earnings moves: premium-selling candidate",
-   "notes": [
-    "implied earnings move 12.6% vs median past earnings move 5.3% (n=9)"
-   ]
-  },
-  {
-   "ticker": "MU",
-   "price": 727.08,
-   "earnings": "2026-12-17",
-   "earnings_in_days": 11,
-   "option_days": 12,
-   "implied_move_pct": 14.7,
-   "implied_earnings_move_pct": 6.0,
-   "ratio_method": 2,
-   "big_day_pct": 9.7,
-   "past_earnings_moves_n": 10,
-   "past_earnings_move_median_pct": 5.9,
-   "past_earnings_move_max_pct": 17.9,
-   "implied_vs_past_moves": 1.02,
-   "atm_spread_pct": 5.6,
-   "min_open_interest": 516,
-   "liquid": true,
-   "realized_vol": 0.93,
-   "below_52w_high_pct": 40.1,
-   "return_3m_pct": -28.5,
-   "range": {
-    "low": 570.51,
-    "mid": 727.08,
-    "high": 926.61,
-    "sigma_pct": 18.9
-   },
-   "call": {
-    "strike": 765,
-    "expiry": "2026-12-18",
-    "cost": 39.55,
-    "breakeven": 804.55,
-    "breakeven_move_pct": 10.7,
-    "p_above_breakeven_hist_pct": 29.6,
-    "max_loss": "100% of premium",
-    "p_above_breakeven_implied_pct": 27.5,
-    "value_multiple_if_move_up": {
-     "1x_implied_move": 1.74,
-     "2x_implied_move": 4.44,
-     "3x_implied_move": 7.14
-    }
-   },
-   "why_screened": [
-    "earnings in 11d"
-   ],
-   "score": 3.0,
-   "tag": "options slightly rich vs past earnings moves",
-   "notes": [
-    "implied earnings move 6.0% vs median past earnings move 5.9% (n=10)"
-   ]
-  },
-  {
-   "ticker": "LEN",
-   "price": 79.67,
-   "earnings": "2026-12-16",
-   "earnings_in_days": 10,
-   "option_days": 12,
-   "implied_move_pct": 11.1,
-   "implied_earnings_move_pct": 8.7,
-   "ratio_method": 2,
-   "big_day_pct": 4.7,
-   "past_earnings_moves_n": 4,
-   "past_earnings_move_median_pct": 5.5,
-   "past_earnings_move_max_pct": 7.9,
-   "implied_vs_past_moves": 1.59,
-   "atm_spread_pct": 12.7,
-   "min_open_interest": 842,
-   "liquid": true,
-   "realized_vol": 0.48,
-   "below_52w_high_pct": 35.7,
-   "return_3m_pct": -4.1,
-   "range": {
-    "low": 68.46,
-    "mid": 79.67,
-    "high": 92.71,
-    "sigma_pct": 11.8
-   },
-   "call": {
-    "strike": 84,
-    "expiry": "2026-12-18",
-    "cost": 4.4,
-    "breakeven": 88.4,
-    "breakeven_move_pct": 11.0,
-    "p_above_breakeven_hist_pct": 19.0,
-    "max_loss": "100% of premium",
-    "p_above_breakeven_implied_pct": 14.8,
-    "value_multiple_if_move_up": {
-     "1x_implied_move": 1.03,
-     "2x_implied_move": 3.04,
-     "3x_implied_move": 5.05
-    }
-   },
-   "why_screened": [
-    "earnings in 10d"
-   ],
-   "score": 3.0,
-   "tag": "options rich vs past earnings moves: premium-selling candidate",
-   "notes": [
-    "implied earnings move 8.7% vs median past earnings move 5.5% (n=4)"
-   ]
-  },
-  {
-   "ticker": "AVGO",
-   "price": 317.18,
-   "earnings": "2026-12-09",
-   "earnings_in_days": 3,
-   "option_days": 5,
-   "implied_move_pct": 10.8,
-   "implied_earnings_move_pct": 9.2,
-   "ratio_method": 2,
-   "big_day_pct": 6.1,
-   "past_earnings_moves_n": 9,
-   "past_earnings_move_median_pct": 6.9,
-   "past_earnings_move_max_pct": 38.4,
-   "implied_vs_past_moves": 1.33,
-   "atm_spread_pct": 4.1,
-   "min_open_interest": 258,
-   "liquid": true,
-   "realized_vol": 0.61,
-   "below_52w_high_pct": 33.9,
-   "return_3m_pct": -11.2,
-   "range": {
-    "low": 270.41,
-    "mid": 317.18,
-    "high": 372.04,
-    "sigma_pct": 12.4
-   },
-   "call": {
-    "strike": 332.5,
-    "expiry": "2026-12-11",
-    "cost": 10.8,
-    "breakeven": 343.3,
-    "breakeven_move_pct": 8.2,
-    "p_above_breakeven_hist_pct": 26.2,
-    "max_loss": "100% of premium",
-    "p_above_breakeven_implied_pct": 23.9,
-    "value_multiple_if_move_up": {
-     "1x_implied_move": 1.76,
-     "2x_implied_move": 4.93,
-     "3x_implied_move": 8.1
+     "1x_implied_move": 4.77,
+     "2x_implied_move": 12.31,
+     "3x_implied_move": 19.84
     }
    },
    "why_screened": [
@@ -258,7 +158,7 @@
    "score": 1.0,
    "tag": "options rich vs past earnings moves: premium-selling candidate",
    "notes": [
-    "implied earnings move 9.2% vs median past earnings move 6.9% (n=9)"
+    "implied earnings move 11.7% vs median past earnings move 5.3% (n=9)"
    ]
   }
  ]
