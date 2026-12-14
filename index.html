@@ -51,13 +51,13 @@ function renderCC(s) {
     m.textContent = (c.contracts_max !== undefined ? "Up to " + c.contracts_max + " contracts. " : "") +
       "Model value uses " + (c.realized_vol_used * 100).toFixed(0) + "% realized vol; a strike qualifies only if the market pays " +
       c.settings.min_edge_pct + "%+ over that value (delta ≤ " + c.settings.max_delta + "). " +
-      c.qualifying + " qualifying strikes. Score (0-100) = 40% income above model value + 30% annualized yield + 30% upside kept (low delta), minus 10 if earnings fall before expiry; ranked best first. Contracts = the allowed maximum times score/100 (at least 1; none if the score is under 40). Never sell below the minimum premium.";
+      c.qualifying + " qualifying strikes. Ranked by annualized edge: what the market pays above the model's fair value, as a percentage of the stock price per year. Score 100 = the best strike this week. The system has no preference for keeping upside; the contract count is simply your allowed maximum, and the cap is your setting. Never sell below the minimum premium.";
     root.appendChild(m);
     if (c.top.length && c.top[0].contracts !== undefined) {
       const t0 = c.top[0], rec = document.createElement("p"); rec.style.fontWeight = "600";
       rec.textContent = t0.contracts > 0
-        ? "Recommendation: sell " + t0.contracts + " of " + c.contracts_max + " allowed contracts: the " + t0.expiry + " $" + t0.strike + " call, for at least $" + t0.min_premium + " each (about $" + t0.premium_total + " total at the mid price)."
-        : "Recommendation: sell none; the best strike scores below 40, so the extra income is not worth the capped upside.";
+        ? "Recommendation: sell " + t0.contracts + " contracts (your cap is " + c.contracts_max + "): the " + t0.expiry + " $" + t0.strike + " call, for at least $" + t0.min_premium + " each (about $" + t0.premium_total + " total at the mid price)."
+        : "Recommendation: sell none; no strike pays more than the model says the call is worth.";
       root.appendChild(rec);
     }
     if (c.tax_notes && c.tax_notes.length) {
