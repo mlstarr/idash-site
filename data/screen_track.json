@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-08T02:51:03Z",
+ "generated_at": "2026-12-15T10:39:48Z",
  "run": {
-  "graded": 0,
+  "graded": 65,
   "fetch_failed": 0,
-  "tickers_waiting": 0
+  "tickers_waiting": 40
  },
  "by_horizon": {
   "28": {
-   "runs": 0,
+   "runs": 2,
    "picked": {
-    "n": 0,
-    "avg_excess_pct": null
+    "n": 5,
+    "avg_excess_pct": 2.21
    },
    "not_picked": {
-    "n": 0,
-    "avg_excess_pct": null
+    "n": 60,
+    "avg_excess_pct": -0.18
    },
    "BUY": {
-    "n": 0,
-    "avg_excess_pct": null
+    "n": 1,
+    "avg_excess_pct": -0.14
    },
    "SELL": {
-    "n": 0,
-    "avg_excess_pct": null
+    "n": 13,
+    "avg_excess_pct": -2.12
    },
    "NEUTRAL": {
-    "n": 0,
-    "avg_excess_pct": null
+    "n": 3,
+    "avg_excess_pct": -10.26
    },
    "NO READ": {
-    "n": 0,
-    "avg_excess_pct": null
+    "n": 48,
+    "avg_excess_pct": 1.22
    }
   },
   "84": {
