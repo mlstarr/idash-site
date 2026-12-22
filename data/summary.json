@@ -1,32 +1,25 @@
 {
-  "generated_at": "2026-12-22T11:20:45Z",
+  "generated_at": "2026-12-22T11:22:25Z",
   "run_date": "2026-12-22",
   "tickers": [
     {
       "ticker": "ACHR",
       "last_close": 2.99,
       "last_close_date": "2026-12-21",
-      "close_fact_id": 2215,
+      "close_fact_id": 2309,
       "forecast": {
         "horizon_days": 7,
         "q10": 2.5815,
         "q50": 2.99,
         "q90": 3.4631
       },
-      "realized_vol": 0.8138,
-      "iv_near": 0.7412,
-      "iv_near_days": 2,
-      "iv_atm": 0.8464,
-      "iv_days_to_expiry": 24,
-      "iv_history_weeks": 25,
-      "iv_rank": 40.0,
-      "iv_rv_ratio": 1.04
+      "realized_vol": 0.8138
     },
     {
       "ticker": "ASTS",
       "last_close": 32.83,
       "last_close_date": "2026-12-21",
-      "close_fact_id": 2219,
+      "close_fact_id": 2311,
       "forecast": {
         "horizon_days": 7,
         "q10": 26.9624,
@@ -34,13 +27,6 @@
         "q90": 39.9745
       },
       "realized_vol": 1.0907,
-      "iv_near": 1.2587,
-      "iv_near_days": 2,
-      "iv_atm": 0.9791,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 26,
-      "iv_rank": 19.2,
-      "iv_rv_ratio": 0.9,
       "covered_call": {
         "contracts_max": 21,
         "realized_vol_used": 1.091,
@@ -48,8 +34,20 @@
         "settings": {
           "max_cover_pct": 100,
           "max_delta": 0.5,
-          "min_edge_pct": 10
+          "min_edge_pct": 10,
+          "min_days": 31,
+          "max_days": 100
         },
+        "expiries_checked": [
+          "2027-01-22",
+          "2027-01-29",
+          "2027-02-05",
+          "2027-02-12",
+          "2027-02-19",
+          "2027-03-19"
+        ],
+        "earnings_date_used": "2027-02-03",
+        "earnings_date_confirmed": false,
         "tax_notes": [
           "Selling the call is not taxed when you sell it. If it expires worthless or you buy it back, the premium is a short-term gain taxed at your ordinary rate, even though the shares are long-term.",
           "If the call is assigned, your shares are sold: the gain on them is long-term and tax is due for the year. Any money you reinvest, even back into the same stock, starts a new holding period and is short-term for its first year. The system does not know your cost basis, so it does not put this tax into the ranking; weigh it yourself against the premium.",
@@ -57,441 +55,81 @@
         ],
         "top": [],
         "qualifying": 0,
-        "problems": []
+        "problems": [
+          "2027-01-22: HTTPError",
+          "2027-01-29: HTTPError",
+          "2027-02-05: HTTPError",
+          "2027-02-12: HTTPError",
+          "2027-02-19: HTTPError",
+          "2027-03-19: HTTPError"
+        ]
       }
     },
     {
-      "ticker": "AVAV",
-      "last_close": 143.27,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2223,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 121.0587,
-        "q50": 143.27,
-        "q90": 169.5565
-      },
-      "realized_vol": 0.9332,
-      "iv_near": 1.0461,
-      "iv_near_days": 2,
-      "iv_atm": 0.8544,
-      "iv_days_to_expiry": 24,
-      "iv_history_weeks": 25,
-      "iv_rank": 52.0,
-      "iv_rv_ratio": 0.92
+      "ticker": "AVAV"
     },
     {
-      "ticker": "CRSP",
-      "last_close": 40.99,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2227,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 36.815,
-        "q50": 40.99,
-        "q90": 45.6385
-      },
-      "realized_vol": 0.5951,
-      "iv_near": 0.5117,
-      "iv_near_days": 2,
-      "iv_atm": 0.6057,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 56.0,
-      "iv_rv_ratio": 1.02
+      "ticker": "CRSP"
     },
     {
-      "ticker": "FLY",
-      "last_close": 22.13,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2231,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 18.0124,
-        "q50": 22.13,
-        "q90": 27.1889
-      },
-      "realized_vol": 1.1405,
-      "iv_near": 0.8281,
-      "iv_near_days": 2,
-      "iv_atm": 1.1612,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 100.0,
-      "iv_rv_ratio": 1.02
+      "ticker": "FLY"
     },
     {
-      "ticker": "IONQ",
-      "last_close": 36.23,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2235,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 29.8359,
-        "q50": 36.23,
-        "q90": 43.9945
-      },
-      "realized_vol": 1.0757,
-      "iv_near": 0.7262,
-      "iv_near_days": 2,
-      "iv_atm": 0.8211,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 40.0,
-      "iv_rv_ratio": 0.76
+      "ticker": "IONQ"
     },
     {
-      "ticker": "IPX",
-      "last_close": 11.87,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2239,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 9.9352,
-        "q50": 11.87,
-        "q90": 14.1816
-      },
-      "realized_vol": 0.9857
+      "ticker": "IPX"
     },
     {
-      "ticker": "JOBY",
-      "last_close": 3.82,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2241,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 3.3305,
-        "q50": 3.82,
-        "q90": 4.3815
-      },
-      "realized_vol": 0.7597,
-      "iv_near": 0.5944,
-      "iv_near_days": 2,
-      "iv_atm": 0.801,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 72.0,
-      "iv_rv_ratio": 1.05
+      "ticker": "JOBY"
     },
     {
-      "ticker": "KTOS",
-      "last_close": 34.78,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2245,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 31.0874,
-        "q50": 34.78,
-        "q90": 38.9112
-      },
-      "realized_vol": 0.6218,
-      "iv_near": 0.4738,
-      "iv_near_days": 2,
-      "iv_atm": 0.449,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 26,
-      "iv_rank": 0.0,
-      "iv_rv_ratio": 0.72
+      "ticker": "KTOS"
     },
     {
-      "ticker": "LEU",
-      "last_close": 79.84,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2249,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 68.0061,
-        "q50": 79.84,
-        "q90": 93.7331
-      },
-      "realized_vol": 0.8887,
-      "iv_near": 0.7695,
-      "iv_near_days": 24,
-      "iv_atm": 0.7695,
-      "iv_days_to_expiry": 24,
-      "iv_history_weeks": 25,
-      "iv_rank": 0.0,
-      "iv_rv_ratio": 0.87
+      "ticker": "LEU"
     },
     {
-      "ticker": "LUNR",
-      "last_close": 11.2,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2253,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 9.2298,
-        "q50": 11.2,
-        "q90": 13.5907
-      },
-      "realized_vol": 1.0718,
-      "iv_near": 0.9127,
-      "iv_near_days": 2,
-      "iv_atm": 0.9068,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 0.0,
-      "iv_rv_ratio": 0.85
+      "ticker": "LUNR"
     },
     {
-      "ticker": "OKLO",
-      "last_close": 21.88,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2257,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 18.494,
-        "q50": 21.88,
-        "q90": 25.886
-      },
-      "realized_vol": 0.9314,
-      "iv_near": 0.8993,
-      "iv_near_days": 2,
-      "iv_atm": 0.8246,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 16.0,
-      "iv_rv_ratio": 0.89
+      "ticker": "OKLO"
     },
     {
-      "ticker": "ONDS",
-      "last_close": 5.15,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2261,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 4.3274,
-        "q50": 5.15,
-        "q90": 6.129
-      },
-      "realized_vol": 0.9641,
-      "iv_near": 0.7573,
-      "iv_near_days": 2,
-      "iv_atm": 0.8674,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 20.0,
-      "iv_rv_ratio": 0.9
+      "ticker": "ONDS"
     },
     {
-      "ticker": "PL",
-      "last_close": 14.14,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2265,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 12.1959,
-        "q50": 14.14,
-        "q90": 16.394
-      },
-      "realized_vol": 0.8193,
-      "iv_near": 0.7902,
-      "iv_near_days": 2,
-      "iv_atm": 0.6376,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 0.0,
-      "iv_rv_ratio": 0.78
+      "ticker": "PL"
     },
     {
-      "ticker": "PLTR",
-      "last_close": 207.04,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2269,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 186.7348,
-        "q50": 207.04,
-        "q90": 229.5532
-      },
-      "realized_vol": 0.5718,
-      "iv_near": 0.4047,
-      "iv_near_days": 2,
-      "iv_atm": 0.4409,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 0.0,
-      "iv_rv_ratio": 0.77
+      "ticker": "PLTR"
     },
     {
-      "ticker": "QBTS",
-      "last_close": 10.49,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2273,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 8.7141,
-        "q50": 10.49,
-        "q90": 12.6279
-      },
-      "realized_vol": 1.0275,
-      "iv_near": 0.9891,
-      "iv_near_days": 2,
-      "iv_atm": 0.7678,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 4.0,
-      "iv_rv_ratio": 0.75
+      "ticker": "QBTS"
     },
     {
-      "ticker": "RCAT",
-      "last_close": 2.5,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2277,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 1.9415,
-        "q50": 2.5,
-        "q90": 3.2191
-      },
-      "realized_vol": 1.4004,
-      "iv_near": 1.9244,
-      "iv_near_days": 2,
-      "iv_atm": 1.0315,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 0,
-      "iv_rank": null,
-      "iv_rv_ratio": 0.74
+      "ticker": "RCAT"
     },
     {
-      "ticker": "RDW",
-      "last_close": 6.82,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2281,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 5.6871,
-        "q50": 6.82,
-        "q90": 8.1786
-      },
-      "realized_vol": 1.0064,
-      "iv_near": 0.8643,
-      "iv_near_days": 2,
-      "iv_atm": 0.6316,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 0.0,
-      "iv_rv_ratio": 0.63
+      "ticker": "RDW"
     },
     {
-      "ticker": "RGTI",
-      "last_close": 12.78,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2285,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 10.5028,
-        "q50": 12.78,
-        "q90": 15.551
-      },
-      "realized_vol": 1.0871,
-      "iv_near": 0.9567,
-      "iv_near_days": 2,
-      "iv_atm": 0.8369,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 4.0,
-      "iv_rv_ratio": 0.77
+      "ticker": "RGTI"
     },
     {
-      "ticker": "RKLB",
-      "last_close": 61.12,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2289,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 52.0844,
-        "q50": 61.12,
-        "q90": 71.723
-      },
-      "realized_vol": 0.8862,
-      "iv_near": 0.716,
-      "iv_near_days": 2,
-      "iv_atm": 0.7779,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 28.0,
-      "iv_rv_ratio": 0.88
+      "ticker": "RKLB"
     },
     {
-      "ticker": "SMR",
-      "last_close": 3.01,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2293,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 2.5514,
-        "q50": 3.01,
-        "q90": 3.5511
-      },
-      "realized_vol": 0.9158,
-      "iv_near": 1.3297,
-      "iv_near_days": 2,
-      "iv_atm": 0.9976,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 68.0,
-      "iv_rv_ratio": 1.09
+      "ticker": "SMR"
     },
     {
-      "ticker": "TEM",
-      "last_close": 71.22,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2297,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 60.6601,
-        "q50": 71.22,
-        "q90": 83.6183
-      },
-      "realized_vol": 0.889,
-      "iv_near": 0.6136,
-      "iv_near_days": 2,
-      "iv_atm": 0.6438,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 25,
-      "iv_rank": 0.0,
-      "iv_rv_ratio": 0.72
+      "ticker": "TEM"
     },
     {
-      "ticker": "UUUU",
-      "last_close": 5.82,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2301,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 5.0778,
-        "q50": 5.82,
-        "q90": 6.6707
-      },
-      "realized_vol": 0.7557,
-      "iv_near": 0.7992,
-      "iv_near_days": 2,
-      "iv_atm": 0.4705,
-      "iv_days_to_expiry": 31,
-      "iv_history_weeks": 0,
-      "iv_rank": null,
-      "iv_rv_ratio": 0.62
+      "ticker": "UUUU"
     },
     {
-      "ticker": "XNDU",
-      "last_close": 3.57,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2305,
-      "forecast": {
-        "horizon_days": 7,
-        "q10": 2.858,
-        "q50": 3.57,
-        "q90": 4.4593
-      },
-      "realized_vol": 1.2322,
-      "iv_near": 1.0359,
-      "iv_near_days": 2,
-      "iv_atm": 1.2815,
-      "iv_days_to_expiry": 24,
-      "iv_history_weeks": 0,
-      "iv_rank": null,
-      "iv_rv_ratio": 1.04
+      "ticker": "XNDU"
     }
   ],
   "alerts": [
@@ -503,7 +141,7 @@
   "scoring": {
     "scored_total": 336,
     "mean_rel_pinball_loss": 0.05157880460635447,
-    "scored_this_run": 48
+    "scored_this_run": 0
   },
   "cc_tracking": {
     "logged": 18,
@@ -516,6 +154,12 @@
       "n": 15,
       "breach_rate_pct": 46.7,
       "avg_net_vs_holding_pct_of_spot": -1.19
+    },
+    "current_method": {
+      "since": "2026-12-22",
+      "n": 0,
+      "breach_rate_pct": null,
+      "avg_net_vs_holding_pct_of_spot": null
     },
     "scored_this_run": 0
   }
