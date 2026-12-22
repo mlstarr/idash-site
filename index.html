@@ -42,6 +42,17 @@
 <script>
 const fmt = (v, d = 2) => (v === null || v === undefined) ? "n/a" : Number(v).toFixed(d);
 function cell(text, cls) { const td = document.createElement("td"); if (cls) td.className = cls; td.textContent = text; return td; }
+function mismatchText(c, close) {
+  const mm = c.quote_mismatch || [];
+  return mm.length + " of " + (c.expiries_checked || []).length + " expirations were skipped because their option quotes don't match the stock price (they imply about $" + mm[0].implied_price + "; the close used is $" + close + ").";
+}
+function ccNoResult(c, close) {
+  const bad = (c.problems || []).length, mm = (c.quote_mismatch || []).length, all = (c.expiries_checked || []).length;
+  const unread = (bad ? " " + bad + " of " + all + " expirations could not be loaded and were not checked." : "") + (mm ? " " + mismatchText(c, close) : "");
+  if (mm && bad + mm >= all) return "Quotes don't match: there is no covered-call result either way." + unread;
+  if (bad && bad >= all) return "Option quotes could not be loaded in this run, so there is no covered-call result either way.";
+  return "Nothing qualifies" + (unread ? " among the expirations that could be checked." : " right now: no covered call is the recommendation.") + unread;
+}
 function renderCC(s) {
   const root = document.getElementById("cc");
   (s.tickers || []).filter(t => t.covered_call).forEach(t => {
@@ -67,7 +78,8 @@ function renderCC(s) {
       const fine = document.createElement("p"); fine.textContent = "General U.S. federal rules, not tax advice. The system does not know your cost basis, bracket or state. Check with a tax professional before selling.";
       tx.append(ul, fine); root.appendChild(tx);
     }
-    if (!c.top.length) { const n = document.createElement("p"); n.textContent = "Nothing qualifies right now: no covered call is the recommendation."; root.appendChild(n); return; }
+    if (!c.top.length) { const n = document.createElement("p"); n.textContent = ccNoResult(c, t.last_close); root.appendChild(n); return; }
+    if ((c.quote_mismatch || []).length) { const n = document.createElement("p"); n.className = "warn"; n.textContent = mismatchText(c, t.last_close); root.appendChild(n); }
     const tb = document.createElement("table");
     tb.innerHTML = "<thead><tr><th>Expiry</th><th class='num'>Strike</th><th class='num'>Delta</th><th class='num'>Bid / Ask</th><th class='num'>Model value</th><th class='num'>Edge ($/share)</th><th class='num'>Min premium</th><th class='num'>Yield (ann.)</th><th class='num'>Score</th><th class='num'>Contracts</th><th class='num'>Premium total</th><th>Note</th></tr></thead>";
     const body = document.createElement("tbody");
@@ -87,7 +99,7 @@ fetch("data/screen.json", { cache: "no-store" }).then(r => r.ok ? r.json() : nul
   const root = document.getElementById("screen");
   const h = document.createElement("h2"); h.textContent = "Entry screen: setups to research"; root.appendChild(h);
   const note = document.createElement("p"); note.className = "muted";
-  note.textContent = "Side compares what options charge for the earnings move with how far the stock has really moved after past reports: BUY SIDE means options are cheap relative to history, SELL SIDE means they are rich (useful for covered calls or cash-secured puts, not for buying calls). It does not predict whether the stock goes up. Chance call profits is the chance of finishing above the call's break-even, from the stock's history and from option prices. Picks are logged and later graded against the other stocks screened. " + sc.stats.pool + " index names -> " + sc.stats.stage1 + " with a catalyst -> " + sc.stats.evaluated + " checked. Generated " + sc.generated_at + ".";
+  note.textContent = "Side compares what options charge for the earnings move with how far the stock has really moved after past reports: BUY SIDE means options are cheap relative to history, SELL SIDE means they are rich (useful for covered calls or cash-secured puts, not for buying calls). It does not predict whether the stock goes up. Chance call profits is the chance of finishing above the call's break-even, from the stock's history and from option prices. Picks are logged and later graded against the other stocks screened. " + sc.stats.pool + " index names -> " + sc.stats.stage1 + " with a catalyst -> " + sc.stats.evaluated + " checked." + (sc.stats.quote_mismatch ? " " + sc.stats.quote_mismatch + " could not be picked because their option quotes don't match the stock price." : "") + " Generated " + sc.generated_at + ".";
   root.appendChild(note);
   const tb = document.createElement("table");
   tb.innerHTML = "<thead><tr><th>Ticker</th><th class='num'>Price</th><th>Side</th><th>Why screened</th><th class='num'>Implied earnings move</th><th class='num'>Past earnings move (median)</th><th class='num'>Chance call profits</th><th class='num'>Below 52w high</th></tr></thead>";

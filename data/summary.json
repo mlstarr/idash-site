@@ -1,25 +1,32 @@
 {
-  "generated_at": "2026-12-22T11:22:25Z",
+  "generated_at": "2026-12-22T12:35:24Z",
   "run_date": "2026-12-22",
   "tickers": [
     {
       "ticker": "ACHR",
       "last_close": 2.99,
       "last_close_date": "2026-12-21",
-      "close_fact_id": 2309,
+      "close_fact_id": 2313,
       "forecast": {
         "horizon_days": 7,
         "q10": 2.5815,
         "q50": 2.99,
         "q90": 3.4631
       },
-      "realized_vol": 0.8138
+      "realized_vol": 0.8138,
+      "iv_near": 0.7412,
+      "iv_near_days": 2,
+      "iv_atm": 0.8464,
+      "iv_days_to_expiry": 24,
+      "iv_history_weeks": 26,
+      "iv_rank": 38.5,
+      "iv_rv_ratio": 1.04
     },
     {
       "ticker": "ASTS",
       "last_close": 32.83,
       "last_close_date": "2026-12-21",
-      "close_fact_id": 2311,
+      "close_fact_id": 2317,
       "forecast": {
         "horizon_days": 7,
         "q10": 26.9624,
@@ -62,74 +69,296 @@
           "2027-02-12: HTTPError",
           "2027-02-19: HTTPError",
           "2027-03-19: HTTPError"
-        ]
+        ],
+        "quote_mismatch": [],
+        "quotes_unchecked": []
       }
     },
     {
-      "ticker": "AVAV"
+      "ticker": "AVAV",
+      "last_close": 143.27,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2319,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 121.0587,
+        "q50": 143.27,
+        "q90": 169.5565
+      },
+      "realized_vol": 0.9332
     },
     {
-      "ticker": "CRSP"
+      "ticker": "CRSP",
+      "last_close": 40.99,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2321,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 36.815,
+        "q50": 40.99,
+        "q90": 45.6385
+      },
+      "realized_vol": 0.5951
     },
     {
-      "ticker": "FLY"
+      "ticker": "FLY",
+      "last_close": 22.13,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2323,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 18.0124,
+        "q50": 22.13,
+        "q90": 27.1889
+      },
+      "realized_vol": 1.1405
     },
     {
-      "ticker": "IONQ"
+      "ticker": "IONQ",
+      "last_close": 36.23,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2325,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 29.8359,
+        "q50": 36.23,
+        "q90": 43.9945
+      },
+      "realized_vol": 1.0757
     },
     {
-      "ticker": "IPX"
+      "ticker": "IPX",
+      "last_close": 11.87,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2327,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 9.9352,
+        "q50": 11.87,
+        "q90": 14.1816
+      },
+      "realized_vol": 0.9857
     },
     {
-      "ticker": "JOBY"
+      "ticker": "JOBY",
+      "last_close": 3.82,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2329,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 3.3305,
+        "q50": 3.82,
+        "q90": 4.3815
+      },
+      "realized_vol": 0.7597
     },
     {
-      "ticker": "KTOS"
+      "ticker": "KTOS",
+      "last_close": 34.78,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2331,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 31.0874,
+        "q50": 34.78,
+        "q90": 38.9112
+      },
+      "realized_vol": 0.6218
     },
     {
-      "ticker": "LEU"
+      "ticker": "LEU",
+      "last_close": 79.84,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2333,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 68.0061,
+        "q50": 79.84,
+        "q90": 93.7331
+      },
+      "realized_vol": 0.8887
     },
     {
-      "ticker": "LUNR"
+      "ticker": "LUNR",
+      "last_close": 11.2,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2335,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 9.2298,
+        "q50": 11.2,
+        "q90": 13.5907
+      },
+      "realized_vol": 1.0718
     },
     {
-      "ticker": "OKLO"
+      "ticker": "OKLO",
+      "last_close": 21.88,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2337,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 18.494,
+        "q50": 21.88,
+        "q90": 25.886
+      },
+      "realized_vol": 0.9314
     },
     {
-      "ticker": "ONDS"
+      "ticker": "ONDS",
+      "last_close": 5.15,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2339,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 4.3274,
+        "q50": 5.15,
+        "q90": 6.129
+      },
+      "realized_vol": 0.9641
     },
     {
-      "ticker": "PL"
+      "ticker": "PL",
+      "last_close": 14.14,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2341,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 12.1959,
+        "q50": 14.14,
+        "q90": 16.394
+      },
+      "realized_vol": 0.8193
     },
     {
-      "ticker": "PLTR"
+      "ticker": "PLTR",
+      "last_close": 207.04,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2343,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 186.7348,
+        "q50": 207.04,
+        "q90": 229.5532
+      },
+      "realized_vol": 0.5718
     },
     {
-      "ticker": "QBTS"
+      "ticker": "QBTS",
+      "last_close": 10.49,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2345,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 8.7141,
+        "q50": 10.49,
+        "q90": 12.6279
+      },
+      "realized_vol": 1.0275
     },
     {
-      "ticker": "RCAT"
+      "ticker": "RCAT",
+      "last_close": 2.5,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2347,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 1.9415,
+        "q50": 2.5,
+        "q90": 3.2191
+      },
+      "realized_vol": 1.4004
     },
     {
-      "ticker": "RDW"
+      "ticker": "RDW",
+      "last_close": 6.82,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2349,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 5.6871,
+        "q50": 6.82,
+        "q90": 8.1786
+      },
+      "realized_vol": 1.0064
     },
     {
-      "ticker": "RGTI"
+      "ticker": "RGTI",
+      "last_close": 12.78,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2351,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 10.5028,
+        "q50": 12.78,
+        "q90": 15.551
+      },
+      "realized_vol": 1.0871
     },
     {
-      "ticker": "RKLB"
+      "ticker": "RKLB",
+      "last_close": 61.12,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2353,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 52.0844,
+        "q50": 61.12,
+        "q90": 71.723
+      },
+      "realized_vol": 0.8862
     },
     {
-      "ticker": "SMR"
+      "ticker": "SMR",
+      "last_close": 3.01,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2355,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 2.5514,
+        "q50": 3.01,
+        "q90": 3.5511
+      },
+      "realized_vol": 0.9158
     },
     {
-      "ticker": "TEM"
+      "ticker": "TEM",
+      "last_close": 71.22,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2357,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 60.6601,
+        "q50": 71.22,
+        "q90": 83.6183
+      },
+      "realized_vol": 0.889
     },
     {
-      "ticker": "UUUU"
+      "ticker": "UUUU",
+      "last_close": 5.82,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2359,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 5.0778,
+        "q50": 5.82,
+        "q90": 6.6707
+      },
+      "realized_vol": 0.7557
     },
     {
-      "ticker": "XNDU"
+      "ticker": "XNDU",
+      "last_close": 3.57,
+      "last_close_date": "2026-12-21",
+      "close_fact_id": 2361,
+      "forecast": {
+        "horizon_days": 7,
+        "q10": 2.858,
+        "q50": 3.57,
+        "q90": 4.4593
+      },
+      "realized_vol": 1.2322
     }
   ],
   "alerts": [
