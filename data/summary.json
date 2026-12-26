@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-22T18:01:07Z",
-  "run_date": "2026-12-22",
+  "generated_at": "2026-12-26T20:37:48Z",
+  "run_date": "2026-12-26",
   "tickers": [
     {
       "ticker": "ACHR",
       "last_close": 2.99,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2363,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2411,
       "forecast": {
         "horizon_days": 7,
-        "q10": 2.5815,
+        "q10": 2.5849,
         "q50": 2.99,
-        "q90": 3.4631
+        "q90": 3.4586
       },
-      "realized_vol": 0.8138
+      "realized_vol": 0.8065
     },
     {
       "ticker": "ASTS",
-      "last_close": 32.83,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2365,
+      "last_close": 27.83,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2413,
       "forecast": {
         "horizon_days": 7,
-        "q10": 26.9624,
-        "q50": 32.83,
-        "q90": 39.9745
+        "q10": 22.7977,
+        "q50": 27.83,
+        "q90": 33.9731
       },
-      "realized_vol": 1.0907,
+      "realized_vol": 1.1049,
       "covered_call": {
         "contracts_max": 21,
-        "realized_vol_used": 1.091,
+        "realized_vol_used": 1.105,
         "event_jump_pct": 12.0,
         "settings": {
           "max_cover_pct": 100,
@@ -39,14 +39,13 @@
           "max_days": 100
         },
         "expiries_checked": [
-          "2027-01-22",
           "2027-01-29",
           "2027-02-05",
           "2027-02-12",
           "2027-02-19",
           "2027-03-19"
         ],
-        "earnings_date_used": "2027-02-03",
+        "earnings_date_used": "2027-02-07",
         "earnings_date_confirmed": false,
         "tax_notes": [
           "Selling the call is not taxed when you sell it. If it expires worthless or you buy it back, the premium is a short-term gain taxed at your ordinary rate, even though the shares are long-term.",
@@ -56,7 +55,6 @@
         "top": [],
         "qualifying": 0,
         "problems": [
-          "2027-01-22: HTTPError",
           "2027-01-29: HTTPError",
           "2027-02-05: HTTPError",
           "2027-02-12: HTTPError",
@@ -69,289 +67,289 @@
     },
     {
       "ticker": "AVAV",
-      "last_close": 143.27,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2367,
+      "last_close": 135.39,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2415,
       "forecast": {
         "horizon_days": 7,
-        "q10": 121.0587,
-        "q50": 143.27,
-        "q90": 169.5565
+        "q10": 114.4309,
+        "q50": 135.39,
+        "q90": 160.1879
       },
-      "realized_vol": 0.9332
+      "realized_vol": 0.9317
     },
     {
       "ticker": "CRSP",
-      "last_close": 40.99,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2369,
+      "last_close": 40.21,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2417,
       "forecast": {
         "horizon_days": 7,
-        "q10": 36.815,
-        "q50": 40.99,
-        "q90": 45.6385
+        "q10": 36.1021,
+        "q50": 40.21,
+        "q90": 44.7853
       },
-      "realized_vol": 0.5951
+      "realized_vol": 0.597
     },
     {
       "ticker": "FLY",
-      "last_close": 22.13,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2371,
+      "last_close": 19.97,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2419,
       "forecast": {
         "horizon_days": 7,
-        "q10": 18.0124,
-        "q50": 22.13,
-        "q90": 27.1889
+        "q10": 16.2338,
+        "q50": 19.97,
+        "q90": 24.5661
       },
-      "realized_vol": 1.1405
+      "realized_vol": 1.1475
     },
     {
       "ticker": "IONQ",
-      "last_close": 36.23,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2373,
+      "last_close": 31.02,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2421,
       "forecast": {
         "horizon_days": 7,
-        "q10": 29.8359,
-        "q50": 36.23,
-        "q90": 43.9945
+        "q10": 25.4463,
+        "q50": 31.02,
+        "q90": 37.8146
       },
-      "realized_vol": 1.0757
+      "realized_vol": 1.0972
     },
     {
       "ticker": "IPX",
-      "last_close": 11.87,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2375,
+      "last_close": 12.33,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2423,
       "forecast": {
         "horizon_days": 7,
-        "q10": 9.9352,
-        "q50": 11.87,
-        "q90": 14.1816
+        "q10": 10.3429,
+        "q50": 12.33,
+        "q90": 14.6988
       },
-      "realized_vol": 0.9857
+      "realized_vol": 0.9735
     },
     {
       "ticker": "JOBY",
-      "last_close": 3.82,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2377,
+      "last_close": 3.6,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2425,
       "forecast": {
         "horizon_days": 7,
-        "q10": 3.3305,
-        "q50": 3.82,
-        "q90": 4.3815
+        "q10": 3.1341,
+        "q50": 3.6,
+        "q90": 4.1352
       },
-      "realized_vol": 0.7597
+      "realized_vol": 0.7678
     },
     {
       "ticker": "KTOS",
-      "last_close": 34.78,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2379,
+      "last_close": 33.605,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2427,
       "forecast": {
         "horizon_days": 7,
-        "q10": 31.0874,
-        "q50": 34.78,
-        "q90": 38.9112
+        "q10": 30.058,
+        "q50": 33.605,
+        "q90": 37.5705
       },
-      "realized_vol": 0.6218
+      "realized_vol": 0.6179
     },
     {
       "ticker": "LEU",
-      "last_close": 79.84,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2381,
+      "last_close": 79.67,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2429,
       "forecast": {
         "horizon_days": 7,
-        "q10": 68.0061,
-        "q50": 79.84,
-        "q90": 93.7331
+        "q10": 67.8549,
+        "q50": 79.67,
+        "q90": 93.5424
       },
-      "realized_vol": 0.8887
+      "realized_vol": 0.8892
     },
     {
       "ticker": "LUNR",
-      "last_close": 11.2,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2383,
+      "last_close": 10.08,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2431,
       "forecast": {
         "horizon_days": 7,
-        "q10": 9.2298,
-        "q50": 11.2,
-        "q90": 13.5907
+        "q10": 8.2897,
+        "q50": 10.08,
+        "q90": 12.2569
       },
-      "realized_vol": 1.0718
+      "realized_vol": 1.0832
     },
     {
       "ticker": "OKLO",
-      "last_close": 21.88,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2385,
+      "last_close": 20.72,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2433,
       "forecast": {
         "horizon_days": 7,
-        "q10": 18.494,
-        "q50": 21.88,
-        "q90": 25.886
+        "q10": 17.4847,
+        "q50": 20.72,
+        "q90": 24.554
       },
-      "realized_vol": 0.9314
+      "realized_vol": 0.9405
     },
     {
       "ticker": "ONDS",
-      "last_close": 5.15,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2387,
+      "last_close": 5.17,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2435,
       "forecast": {
         "horizon_days": 7,
-        "q10": 4.3274,
-        "q50": 5.15,
-        "q90": 6.129
+        "q10": 4.3161,
+        "q50": 5.17,
+        "q90": 6.1928
       },
-      "realized_vol": 0.9641
+      "realized_vol": 1.0
     },
     {
       "ticker": "PL",
-      "last_close": 14.14,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2389,
+      "last_close": 12.57,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2437,
       "forecast": {
         "horizon_days": 7,
-        "q10": 12.1959,
-        "q50": 14.14,
-        "q90": 16.394
+        "q10": 10.8178,
+        "q50": 12.57,
+        "q90": 14.6061
       },
-      "realized_vol": 0.8193
+      "realized_vol": 0.8316
     },
     {
       "ticker": "PLTR",
-      "last_close": 207.04,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2391,
+      "last_close": 208.16,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2439,
       "forecast": {
         "horizon_days": 7,
-        "q10": 186.7348,
-        "q50": 207.04,
-        "q90": 229.5532
+        "q10": 187.7528,
+        "q50": 208.16,
+        "q90": 230.7853
       },
-      "realized_vol": 0.5718
+      "realized_vol": 0.5716
     },
     {
       "ticker": "QBTS",
-      "last_close": 10.49,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2393,
+      "last_close": 9.18,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2441,
       "forecast": {
         "horizon_days": 7,
-        "q10": 8.7141,
-        "q50": 10.49,
-        "q90": 12.6279
+        "q10": 7.5928,
+        "q50": 9.18,
+        "q90": 11.099
       },
-      "realized_vol": 1.0275
+      "realized_vol": 1.0516
     },
     {
       "ticker": "RCAT",
-      "last_close": 2.5,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2395,
+      "last_close": 2.44,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2443,
       "forecast": {
         "horizon_days": 7,
-        "q10": 1.9415,
-        "q50": 2.5,
-        "q90": 3.2191
+        "q10": 1.8895,
+        "q50": 2.44,
+        "q90": 3.1509
       },
-      "realized_vol": 1.4004
+      "realized_vol": 1.4164
     },
     {
       "ticker": "RDW",
-      "last_close": 6.82,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2397,
+      "last_close": 6.32,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2445,
       "forecast": {
         "horizon_days": 7,
-        "q10": 5.6871,
-        "q50": 6.82,
-        "q90": 8.1786
+        "q10": 5.2675,
+        "q50": 6.32,
+        "q90": 7.5829
       },
-      "realized_vol": 1.0064
+      "realized_vol": 1.0092
     },
     {
       "ticker": "RGTI",
-      "last_close": 12.78,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2399,
+      "last_close": 10.78,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2447,
       "forecast": {
         "horizon_days": 7,
-        "q10": 10.5028,
-        "q50": 12.78,
-        "q90": 15.551
+        "q10": 8.8143,
+        "q50": 10.78,
+        "q90": 13.184
       },
-      "realized_vol": 1.0871
+      "realized_vol": 1.1152
     },
     {
       "ticker": "RKLB",
-      "last_close": 61.12,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2401,
+      "last_close": 56.44,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2449,
       "forecast": {
         "horizon_days": 7,
-        "q10": 52.0844,
-        "q50": 61.12,
-        "q90": 71.723
+        "q10": 47.9787,
+        "q50": 56.44,
+        "q90": 66.3935
       },
-      "realized_vol": 0.8862
+      "realized_vol": 0.8998
     },
     {
       "ticker": "SMR",
-      "last_close": 3.01,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2403,
+      "last_close": 3.03,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2451,
       "forecast": {
         "horizon_days": 7,
-        "q10": 2.5514,
-        "q50": 3.01,
-        "q90": 3.5511
+        "q10": 2.5547,
+        "q50": 3.03,
+        "q90": 3.5937
       },
-      "realized_vol": 0.9158
+      "realized_vol": 0.9451
     },
     {
       "ticker": "TEM",
-      "last_close": 71.22,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2405,
+      "last_close": 66.57,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2453,
       "forecast": {
         "horizon_days": 7,
-        "q10": 60.6601,
-        "q50": 71.22,
-        "q90": 83.6183
+        "q10": 56.6755,
+        "q50": 66.57,
+        "q90": 78.1919
       },
-      "realized_vol": 0.889
+      "realized_vol": 0.8914
     },
     {
       "ticker": "UUUU",
-      "last_close": 5.82,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2407,
+      "last_close": 6.75,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2455,
       "forecast": {
         "horizon_days": 7,
-        "q10": 5.0778,
-        "q50": 5.82,
-        "q90": 6.6707
+        "q10": 5.8574,
+        "q50": 6.75,
+        "q90": 7.7787
       },
-      "realized_vol": 0.7557
+      "realized_vol": 0.7858
     },
     {
       "ticker": "XNDU",
-      "last_close": 3.57,
-      "last_close_date": "2026-12-21",
-      "close_fact_id": 2409,
+      "last_close": 3.53,
+      "last_close_date": "2026-12-24",
+      "close_fact_id": 2457,
       "forecast": {
         "horizon_days": 7,
-        "q10": 2.858,
-        "q50": 3.57,
-        "q90": 4.4593
+        "q10": 2.8093,
+        "q50": 3.53,
+        "q90": 4.4356
       },
-      "realized_vol": 1.2322
+      "realized_vol": 1.2651
     }
   ],
   "alerts": [

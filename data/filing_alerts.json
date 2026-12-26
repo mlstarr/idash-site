@@ -1,7 +1,208 @@
 {
- "generated_at": "2026-12-22T18:01:13Z",
- "errors": 24,
- "stale": true,
- "latest_filing_date": null,
- "alerts": {}
+ "generated_at": "2026-12-26T20:37:55Z",
+ "errors": 0,
+ "stale": false,
+ "latest_filing_date": "2026-12-22",
+ "alerts": {
+  "ACHR": {
+   "ticker": "ACHR",
+   "recent": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824502/000110465926136573/0001104659-26-136573-index.htm",
+     "category": "event",
+     "new": true
+    },
+    {
+     "form": "424B7",
+     "filed": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824502/000110465926136563/0001104659-26-136563-index.htm",
+     "category": "dilution_watch",
+     "new": true
+    },
+    {
+     "form": "424B7",
+     "filed": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824502/000110465926136561/0001104659-26-136561-index.htm",
+     "category": "dilution_watch",
+     "new": true
+    },
+    {
+     "form": "SCHEDULE 13D",
+     "filed": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824502/000119312526491269/0001193125-26-491269-index.htm",
+     "category": "ownership",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 8
+  },
+  "ASTS": {
+   "ticker": "ASTS",
+   "recent": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/0001493152-26-057290-index.htm",
+     "category": "event",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 6
+  },
+  "AVAV": {
+   "ticker": "AVAV",
+   "recent": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/0001104659-26-135657-index.htm",
+     "category": "periodic",
+     "new": true
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
+     "category": "event",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 0
+  },
+  "IONQ": {
+   "ticker": "IONQ",
+   "recent": [
+    {
+     "form": "424B7",
+     "filed": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506084/0001193125-26-506084-index.htm",
+     "category": "dilution_watch",
+     "new": true
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/0001193125-26-506080-index.htm",
+     "category": "event",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 9
+  },
+  "KTOS": {
+   "ticker": "KTOS",
+   "recent": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000093/0001069258-26-000093-index.htm",
+     "category": "event",
+     "new": true
+    },
+    {
+     "form": "424B3",
+     "filed": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000092/0001069258-26-000092-index.htm",
+     "category": "dilution_watch",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 7
+  },
+  "LEU": {
+   "ticker": "LEU",
+   "recent": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/0001628280-26-077542-index.htm",
+     "category": "event",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 3
+  },
+  "ONDS": {
+   "ticker": "ONDS",
+   "recent": [
+    {
+     "form": "424B7",
+     "filed": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026127886/0001213900-26-127886-index.htm",
+     "category": "dilution_watch",
+     "new": true
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/0001213900-26-127885-index.htm",
+     "category": "event",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 19
+  },
+  "PL": {
+   "ticker": "PL",
+   "recent": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/0001193125-26-493236-index.htm",
+     "category": "periodic",
+     "new": true
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/0001193125-26-493171-index.htm",
+     "category": "event",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 2
+  },
+  "QBTS": {
+   "ticker": "QBTS",
+   "recent": [],
+   "shelf_filings_12m": 2
+  },
+  "RCAT": {
+   "ticker": "RCAT",
+   "recent": [],
+   "shelf_filings_12m": 3
+  },
+  "RDW": {
+   "ticker": "RDW",
+   "recent": [],
+   "shelf_filings_12m": 2
+  },
+  "RKLB": {
+   "ticker": "RKLB",
+   "recent": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+     "category": "event",
+     "new": true
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/0001753926-26-002424-index.htm",
+     "category": "event",
+     "new": true
+    }
+   ],
+   "shelf_filings_12m": 5
+  },
+  "SMR": {
+   "ticker": "SMR",
+   "recent": [],
+   "shelf_filings_12m": 1
+  }
+ }
 }
